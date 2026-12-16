@@ -43,20 +43,19 @@ Run it once manually from the **Actions** tab (`workflow_dispatch`) to see your 
 
 ## Example Job Summary Output
 
-```markdown
-## CIRadar GitHub Actions Audit (30d) - `acme/saas-platform`
-
-- **Estimated CI Spend:** `$642.80` (11,420 billable min)
-- **Detected Waste:** `$218.40` (34% of total - 41 flaky retries, 18 cancelled runs)
-- **Estimated Monthly Savings from Quick Fixes:** `$195.00/mo`
-
-### Top Cost Drivers
-| Workflow / Job | Runner | Runs | Billable Min | Est. Cost |
-|---|---|---:|---:|---:|
-| `E2E Playwright / macos-14-matrix` | `macos-14` | 312 | 3,551 | **$284.10** |
-| `CI PR / integration-tests` | `ubuntu-24.04-4-cores` | 480 | 6,140 | **$196.50** |
-| `Deploy Preview / docker-build` | `ubuntu-24.04-8-cores` | 210 | 3,193 | **$102.20** |
-```
+> ### CIRadar GitHub Actions Audit (30d) - `acme/saas-platform`
+>
+> - **Estimated CI Spend:** `$642.80` (11,420 billable min)
+> - **Detected Waste:** `$218.40` (34% of total - 41 flaky retries, 18 cancelled runs)
+> - **Estimated Monthly Savings from Quick Fixes:** `$195.00/mo`
+>
+> #### Top Cost Drivers
+>
+> | Workflow / Job | Runner | Runs | Billable Min | Est. Cost |
+> |---|---|---:|---:|---:|
+> | `E2E Playwright / macos-14-matrix` | `macos-14` | 312 | 3,551 | **$284.10** |
+> | `CI PR / integration-tests` | `ubuntu-24.04-4-cores` | 480 | 6,140 | **$196.50** |
+> | `Deploy Preview / docker-build` | `ubuntu-24.04-8-cores` | 210 | 3,193 | **$102.20** |
 
 ---
 
