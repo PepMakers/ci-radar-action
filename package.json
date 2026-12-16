@@ -1,0 +1,9 @@
+{
+  "name": "@ciradar/action",
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "build": "../../apps/web/node_modules/.bin/tsc -p tsconfig.build.json",
+    "test:local": "node dist/packages/action/src/index.js --demo"
+  }
+}

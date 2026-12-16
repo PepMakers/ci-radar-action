@@ -1,0 +1,38 @@
+name: "CIRadar - GitHub Actions Cost & Flaky Audit"
+description: "Audit GitHub Actions spend by workflow/job/runner, detect flaky retry waste, and get copy-paste YAML cost fixes in your Job Summary."
+author: "PepMakers"
+branding:
+  icon: "activity"
+  color: "blue"
+
+inputs:
+  github-token:
+    description: "GitHub token with actions:read and contents:read (defaults to GITHUB_TOKEN)"
+    required: false
+    default: ${{ github.token }}
+  days:
+    description: "Lookback window in days (default: 30)"
+    required: false
+    default: "30"
+  max-runs:
+    description: "Maximum workflow runs to inspect (default: 50)"
+    required: false
+    default: "50"
+  post-summary:
+    description: "Write Markdown audit report to GitHub Job Summary (true/false)"
+    required: false
+    default: "true"
+
+outputs:
+  estimated-usd:
+    description: "Estimated GitHub Actions compute spend in USD for the window"
+  wasted-usd:
+    description: "Estimated wasted spend in USD from flaky retries and cancelled runs"
+  flaky-retries:
+    description: "Count of detected fail-then-pass flaky retry events"
+  savings-usd:
+    description: "Estimated monthly savings in USD from suggested YAML fixes"
+
+runs:
+  using: "node20"
+  main: "dist/packages/action/src/index.js"
