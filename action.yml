@@ -1,5 +1,5 @@
 name: "CIRadar - GitHub Actions Cost & Flaky Audit"
-description: "Audit GitHub Actions spend by workflow/job/runner, detect flaky retry waste, and get copy-paste YAML cost fixes in your Job Summary."
+description: "Audit GitHub Actions spend by job/runner, detect flaky retry waste, and get YAML cost fixes."
 author: "PepMakers"
 branding:
   icon: "activity"
