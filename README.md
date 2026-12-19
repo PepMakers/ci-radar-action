@@ -43,6 +43,8 @@ Run it once manually from the **Actions** tab (`workflow_dispatch`) to see your 
 
 ## Example Job Summary Output
 
+![CIRadar GitHub Actions Job Summary Preview](./assets/job-summary-preview.png)
+
 > ### CIRadar GitHub Actions Audit (30d) - `acme/saas-platform`
 >
 > - **Estimated CI Spend:** `$642.80` (11,420 billable min)
